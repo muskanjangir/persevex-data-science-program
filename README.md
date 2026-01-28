@@ -36,7 +36,7 @@ This repository serves as a central portfolio of my learning and practical work 
 End-to-end machine learning project to predict telecom customer churn and support customer retention strategies.
 
 🔗 GitHub Repository:  
-👉 https://github.com/your-username/customer-churn-prediction
+👉 https://github.com/muskanjangir/customer-churn-prediction
 
 ---
 
@@ -44,7 +44,7 @@ End-to-end machine learning project to predict telecom customer churn and suppor
 Capstone data science project for social good analyzing the relationship between female education and economic growth using World Bank data.
 
 🔗 GitHub Repository:  
-👉 https://github.com/your-username/capstone-female-education-economic-growth
+👉 https://github.com/muskanjangir/Capstone-Project--female-education-economic-growth
 
 ---
 
